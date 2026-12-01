@@ -8,7 +8,7 @@
 <body>
 <title>Gabriel Barrilli</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Gabriel Barrilli: desenvolvedor back end Java, Spring Boot, microsserviços e automação com IA.">
+<meta name="description" content="Gabriel Barrilli: desenvolvedor back end Java, Spring Boot, microsserviços e automação com IA. / Java back end developer, Spring Boot, microservices and AI automation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -47,11 +47,17 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:2
 .logo b{color:var(--accent-2);font-family:var(--f-mono);font-weight:500}
 nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:14px;color:var(--muted)}
 nav a:hover{color:var(--fg)}
+.head-actions{display:flex;align-items:center;gap:12px}
 header .btn{padding:9px 16px;font-size:14px}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:9px;padding:3px;background:var(--surface)}
+.lang button{font:600 12px var(--f-mono);letter-spacing:.06em;color:var(--muted);background:none;border:0;border-radius:6px;padding:6px 9px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--accent);color:#fff}
+.lang button:hover{color:var(--fg)}
 @media (max-width:820px){nav{display:none}}
+@media (max-width:420px){header .btn{display:none}}
 
 /* hero */
-.hero{padding-block:72px 80px;border-top:0}
+.hero{padding-block:72px 80px;border-top:0;overflow-x:clip}
 .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
 .hero-copy{display:grid;gap:22px;min-width:0}
 .hero h1{font-size:clamp(2.4rem,5.4vw,3.8rem);font-weight:700}
@@ -75,7 +81,6 @@ header .btn{padding:9px 16px;font-size:14px}
 .code .bar i{width:8px;height:8px;border-radius:50%;background:var(--ok)}
 .code pre{margin:0;padding:10px 12px;white-space:pre-wrap;color:var(--fg)}
 .k{color:#C792EA}.s{color:#F9B27C}.a{color:#7FDBCA}.c{color:#6B7399}
-.hero{overflow-x:clip}
 @media (min-width:1360px){.code{right:-130px}}
 @media (min-width:861px) and (max-width:1359px){.code{right:-18%}}
 @media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero-art{width:min(360px,92%)}.code{right:-2%}}
@@ -137,7 +142,6 @@ header .btn{padding:9px 16px;font-size:14px}
 .p-links a:hover{color:var(--fg)}
 .p-links svg{width:14px;height:14px}
 .p-note{font-size:13px;color:var(--muted);padding:0 20px 20px;margin-top:auto}
-/* previews */
 .arch{display:grid;gap:10px;justify-items:center;width:100%}
 .node{padding:6px 10px;border-radius:7px;border:1px solid var(--line);background:var(--surface-2);white-space:nowrap}
 .node.main{border-color:var(--accent);color:var(--accent-2)}
@@ -186,8 +190,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></symbol>
   <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
-  <symbol id="i-gh" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
-  <symbol id="i-in" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+  <symbol id="i-gh" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.880-1.37-3.88-1.37-.52-1.33-1.28-1.690-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.420-2.69 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.640-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.780-.77 1.780-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
   <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
   <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
   <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>
@@ -195,19 +199,26 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   <symbol id="i-bot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M9 14h.01M15 14h.01"/></symbol>
 </svg>
 
+<!-- Tradução: cada elemento com data-en guarda a versão em inglês; o texto do HTML é o português. -->
 <header>
   <div class="wrap">
     <a class="logo" href="#inicio"><b>&lt;/&gt;</b> barrilli</a>
     <nav aria-label="Seções">
       <ul>
-        <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experiencia">Experiência</a></li>
-        <li><a href="#projetos">Projetos</a></li>
-        <li><a href="#contato">Contato</a></li>
+        <li><a href="#sobre" data-en="About">Sobre</a></li>
+        <li><a href="#skills" data-en="Skills">Skills</a></li>
+        <li><a href="#experiencia" data-en="Experience">Experiência</a></li>
+        <li><a href="#projetos" data-en="Projects">Projetos</a></li>
+        <li><a href="#contato" data-en="Contact">Contato</a></li>
       </ul>
     </nav>
-    <a class="btn primary" href="#contato">Fale comigo <svg><use href="#i-arrow"/></svg></a>
+    <div class="head-actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" id="lang-pt" data-lang="pt" aria-pressed="true" lang="pt-BR">PT</button>
+        <button type="button" id="lang-en" data-lang="en" aria-pressed="false" lang="en">EN</button>
+      </div>
+      <a class="btn primary" href="#contato"><span data-en="Get in touch">Fale comigo</span> <svg><use href="#i-arrow"/></svg></a>
+    </div>
   </div>
 </header>
 
@@ -215,31 +226,37 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   <section class="hero">
     <div class="wrap">
       <div class="hero-copy">
-        <span class="eyebrow" style="justify-self:start">Desenvolvedor Back End Java</span>
-        <h1>Olá, eu sou o <span>Gabriel</span>.</h1>
-        <div class="roles">Construo APIs e microsserviços<small>e automatizo processos com agentes de IA.</small></div>
-        <p class="lead">Mais de 2 anos com Java e Spring Boot 3 em produção: modernização de sistemas legados, mensageria com RabbitMQ, bancos relacionais e CI/CD. Trabalhei 100% em inglês para uma plataforma SaaS com usuários nos EUA. Moro em São Luís (UTC−3) e estou aberto a vagas remotas.</p>
+        <span class="eyebrow" style="justify-self:start" data-en="Java Back End Developer">Desenvolvedor Back End Java</span>
+        <h1 data-en="Hi, I'm <span>Gabriel</span>.">Olá, eu sou o <span>Gabriel</span>.</h1>
+        <div class="roles" data-en="I build APIs and microservices<small>and automate processes with AI agents.</small>">Construo APIs e microsserviços<small>e automatizo processos com agentes de IA.</small></div>
+        <p class="lead" data-en="2+ years with Java and Spring Boot 3 in production: legacy system modernization, messaging with RabbitMQ, relational databases and CI/CD. I worked 100% in English for a SaaS platform with users in the US. Based in São Luís, Brazil (UTC−3), open to remote roles.">Mais de 2 anos com Java e Spring Boot 3 em produção: modernização de sistemas legados, mensageria com RabbitMQ, bancos relacionais e CI/CD. Trabalhei 100% em inglês para uma plataforma SaaS com usuários nos EUA. Moro em São Luís (UTC−3) e estou aberto a vagas remotas.</p>
         <div class="cta">
-          <a class="btn primary" href="#projetos">Ver projetos <svg><use href="#i-arrow"/></svg></a>
-          <a class="btn" href="Gabriel_Barrilli_Backend_Java.pdf" target="_blank" rel="noopener">Currículo em PDF <svg><use href="#i-doc"/></svg></a>
+          <a class="btn primary" href="#projetos"><span data-en="View projects">Ver projetos</span> <svg><use href="#i-arrow"/></svg></a>
+          <a class="btn" href="Gabriel_Barrilli_Backend_Java.pdf" target="_blank" rel="noopener"><span data-en="Résumé (PDF)">Currículo em PDF</span> <svg><use href="#i-doc"/></svg></a>
         </div>
-        <div class="stack-label">Stack do dia a dia</div>
+        <div class="stack-label" data-en="Everyday stack">Stack do dia a dia</div>
         <div class="techs">
           <span class="tech" style="--c:#E76F00"><i></i>Java 21</span>
           <span class="tech" style="--c:#6DB33F"><i></i>Spring Boot 3</span>
           <span class="tech" style="--c:#4F86C6"><i></i>PostgreSQL</span>
           <span class="tech" style="--c:#FF6600"><i></i>RabbitMQ</span>
           <span class="tech" style="--c:#2496ED"><i></i>Docker</span>
-          <span class="tech" style="--c:#C792EA"><i></i>Agentes de IA</span>
+          <span class="tech" style="--c:#C792EA"><i></i><span data-en="AI agents">Agentes de IA</span></span>
         </div>
       </div>
       <div class="hero-art">
         <div class="orb"></div>
         <div class="dots"></div>
-        <div class="photo"><img src="Foto%20perfil%20GitHub.jpg" alt="Foto de Gabriel Barrilli, de terno cinza e gravata lilás"></div>
+        <div class="photo"><img id="photo" src="Foto%20perfil%20GitHub.jpg" alt="Foto de Gabriel Barrilli, de terno cinza e gravata lilás" data-en-alt="Photo of Gabriel Barrilli in a grey suit and lilac tie"></div>
         <div class="code" aria-hidden="true">
           <div class="bar"><span>Gabriel.java</span><i></i></div>
-<pre><span class="a">@Service</span>
+<pre data-en='<span class="a">@Service</span>
+<span class="k">class</span> Gabriel {
+  stack = <span class="s">"Java · Spring"</span>;
+  focus = <span class="s">"microservices"</span>;
+  extra = <span class="s">"AI agents"</span>;
+  <span class="c">// available: remote</span>
+}'><span class="a">@Service</span>
 <span class="k">class</span> Gabriel {
   stack = <span class="s">"Java · Spring"</span>;
   foco  = <span class="s">"microsserviços"</span>;
@@ -254,73 +271,73 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   <section id="sobre">
     <div class="wrap about">
       <div class="about-copy">
-        <span class="eyebrow" style="justify-self:start">Sobre mim</span>
-        <h2>Back end que roda em produção e ainda tira trabalho manual da equipe.</h2>
+        <span class="eyebrow" style="justify-self:start" data-en="About me">Sobre mim</span>
+        <h2 data-en="Back end that runs in production and takes manual work off the team.">Back end que roda em produção e ainda tira trabalho manual da equipe.</h2>
         <div class="timeline-ppf">
-          <div class="ppf"><b>Passado</b><p>Comecei como estagiário na SEAP-MA e fui promovido a desenvolvedor. Em paralelo, atendi a Amplo Soluções e a Connection Express, esta última uma plataforma SaaS dos EUA.</p></div>
-          <div class="ppf"><b>Presente</b><p>Sou engenheiro back end e de IA na Arrais Tertulino Advocacia, onde desenho a automação do fluxo jurídico com agentes de IA.</p></div>
-          <div class="ppf"><b>Futuro</b><p>Quero atuar em times de produto, de preferência remotos e internacionais, com sistemas distribuídos em Java.</p></div>
+          <div class="ppf"><b data-en="Past">Passado</b><p data-en="I started as an intern at SEAP-MA, a Maranhão state government agency, and was promoted to developer. Alongside that, I worked with Amplo Soluções and Connection Express, a US SaaS platform.">Comecei como estagiário na SEAP-MA e fui promovido a desenvolvedor. Em paralelo, atendi a Amplo Soluções e a Connection Express, esta última uma plataforma SaaS dos EUA.</p></div>
+          <div class="ppf"><b data-en="Present">Presente</b><p data-en="I'm a back end and AI engineer at Arrais Tertulino Advocacia, a law firm, where I design the automation of the legal workflow with AI agents.">Sou engenheiro back end e de IA na Arrais Tertulino Advocacia, onde desenho a automação do fluxo jurídico com agentes de IA.</p></div>
+          <div class="ppf"><b data-en="Future">Futuro</b><p data-en="I want to work on product teams, ideally remote and international, building distributed systems in Java.">Quero atuar em times de produto, de preferência remotos e internacionais, com sistemas distribuídos em Java.</p></div>
         </div>
       </div>
       <div class="stats">
-        <div class="stat"><div class="ico"><svg><use href="#i-cal"/></svg></div><div><strong>2+</strong><span>anos com Java e Spring Boot</span></div></div>
-        <div class="stat"><div class="ico"><svg><use href="#i-box"/></svg></div><div><strong>4+</strong><span>microsserviços em produção</span></div></div>
-        <div class="stat"><div class="ico"><svg><use href="#i-bolt"/></svg></div><div><strong>~40%</strong><span>menos tempo de resposta após migrar módulos legados</span></div></div>
-        <div class="stat"><div class="ico"><svg><use href="#i-bot"/></svg></div><div><strong>7 → 2 dias</strong><span>no ciclo de um processo interno, com IA</span></div></div>
+        <div class="stat"><div class="ico"><svg><use href="#i-cal"/></svg></div><div><strong>2+</strong><span data-en="years with Java and Spring Boot">anos com Java e Spring Boot</span></div></div>
+        <div class="stat"><div class="ico"><svg><use href="#i-box"/></svg></div><div><strong>4+</strong><span data-en="microservices in production">microsserviços em produção</span></div></div>
+        <div class="stat"><div class="ico"><svg><use href="#i-bolt"/></svg></div><div><strong>~40%</strong><span data-en="lower response time after migrating legacy modules">menos tempo de resposta após migrar módulos legados</span></div></div>
+        <div class="stat"><div class="ico"><svg><use href="#i-bot"/></svg></div><div><strong data-en="7 → 2 days">7 → 2 dias</strong><span data-en="to complete an internal process, using AI">no ciclo de um processo interno, com IA</span></div></div>
       </div>
     </div>
   </section>
 
   <section id="skills">
     <div class="wrap">
-      <div class="sec-head center"><span class="eyebrow">Competências</span><h2>Ferramentas que uso</h2></div>
+      <div class="sec-head center"><span class="eyebrow" data-en="Skills">Competências</span><h2 data-en="Tools I use">Ferramentas que uso</h2></div>
       <div class="skills">
-        <div class="skill"><h3>Back end</h3><div class="tags"><span class="tag">Java 8/11/17/21</span><span class="tag">Spring Boot 3</span><span class="tag">Spring Data</span><span class="tag">Spring MVC</span><span class="tag">APIs REST</span><span class="tag">OpenFeign</span><span class="tag">Swagger/OpenAPI</span></div></div>
-        <div class="skill"><h3>Mensageria</h3><div class="tags"><span class="tag">RabbitMQ</span><span class="tag">Filas</span><span class="tag">Dead-letter queues</span><span class="tag">Comunicação assíncrona</span></div></div>
-        <div class="skill"><h3>Dados</h3><div class="tags"><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">Modelagem relacional</span><span class="tag">Otimização de queries</span></div></div>
-        <div class="skill"><h3>Testes e qualidade</h3><div class="tags"><span class="tag">JUnit 5</span><span class="tag">Mockito</span><span class="tag">JaCoCo</span><span class="tag">SonarQube</span><span class="tag">Postman</span></div></div>
-        <div class="skill"><h3>DevOps e arquitetura</h3><div class="tags"><span class="tag">Docker</span><span class="tag">Jenkins</span><span class="tag">CI/CD</span><span class="tag">Git/GitLab</span><span class="tag">SOLID</span><span class="tag">Clean Architecture</span></div></div>
-        <div class="skill"><h3>IA aplicada e front</h3><div class="tags"><span class="tag">Agentes de IA</span><span class="tag">LLMs</span><span class="tag">RAG</span><span class="tag">Engenharia de prompt</span><span class="tag">React.js</span><span class="tag">HTML/CSS</span></div></div>
+        <div class="skill"><h3>Back end</h3><div class="tags"><span class="tag">Java 8/11/17/21</span><span class="tag">Spring Boot 3</span><span class="tag">Spring Data</span><span class="tag">Spring MVC</span><span class="tag" data-en="REST APIs">APIs REST</span><span class="tag">OpenFeign</span><span class="tag">Swagger/OpenAPI</span></div></div>
+        <div class="skill"><h3 data-en="Messaging">Mensageria</h3><div class="tags"><span class="tag">RabbitMQ</span><span class="tag" data-en="Queues">Filas</span><span class="tag">Dead-letter queues</span><span class="tag" data-en="Async communication">Comunicação assíncrona</span></div></div>
+        <div class="skill"><h3 data-en="Data">Dados</h3><div class="tags"><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag" data-en="Relational modeling">Modelagem relacional</span><span class="tag" data-en="Query optimization">Otimização de queries</span></div></div>
+        <div class="skill"><h3 data-en="Testing and quality">Testes e qualidade</h3><div class="tags"><span class="tag">JUnit 5</span><span class="tag">Mockito</span><span class="tag">JaCoCo</span><span class="tag">SonarQube</span><span class="tag">Postman</span></div></div>
+        <div class="skill"><h3 data-en="DevOps and architecture">DevOps e arquitetura</h3><div class="tags"><span class="tag">Docker</span><span class="tag">Jenkins</span><span class="tag">CI/CD</span><span class="tag">Git/GitLab</span><span class="tag">SOLID</span><span class="tag">Clean Architecture</span></div></div>
+        <div class="skill"><h3 data-en="Applied AI and front end">IA aplicada e front</h3><div class="tags"><span class="tag" data-en="AI agents">Agentes de IA</span><span class="tag">LLMs</span><span class="tag">RAG</span><span class="tag" data-en="Prompt engineering">Engenharia de prompt</span><span class="tag">React.js</span><span class="tag">HTML/CSS</span></div></div>
       </div>
     </div>
   </section>
 
   <section id="experiencia">
     <div class="wrap">
-      <div class="sec-head"><span class="eyebrow" style="justify-self:start">Experiência</span><h2>Onde trabalhei</h2></div>
+      <div class="sec-head"><span class="eyebrow" style="justify-self:start" data-en="Experience">Experiência</span><h2 data-en="Where I've worked">Onde trabalhei</h2></div>
       <div class="jobs">
         <article class="job now">
-          <div class="job-head"><h3>Engenheiro Back End e de IA <span>· Arrais Tertulino Advocacia</span></h3><time>ago 2026 – atual</time></div>
-          <div class="meta">São Luís · Híbrido</div>
+          <div class="job-head"><h3 data-en="Back End and AI Engineer <span>· Arrais Tertulino Advocacia</span>">Engenheiro Back End e de IA <span>· Arrais Tertulino Advocacia</span></h3><time data-en="Aug 2026 – present">ago 2026 – atual</time></div>
+          <div class="meta" data-en="São Luís, Brazil · Hybrid">São Luís · Híbrido</div>
           <ul>
-            <li>Desenhei a automação do fluxo jurídico integrando agentes de IA (Claude Code, OpenAI Codex, Agent Skills) às rotinas do escritório.</li>
-            <li>Reduzi o ciclo de um processo interno de 1 semana para 2 dias já nas duas primeiras semanas.</li>
-            <li>Montei um pipeline de validação em camadas (triagem → análise → redação → revisão sênior) e uma base de conhecimento versionada com curadoria automática.</li>
+            <li data-en="Designed the automation of the firm's legal workflow, integrating AI agents (Claude Code, OpenAI Codex, Agent Skills) into existing routines.">Desenhei a automação do fluxo jurídico integrando agentes de IA (Claude Code, OpenAI Codex, Agent Skills) às rotinas do escritório.</li>
+            <li data-en="Cut an internal process from 1 week to 2 days within my first two weeks.">Reduzi o ciclo de um processo interno de 1 semana para 2 dias já nas duas primeiras semanas.</li>
+            <li data-en="Built a layered validation pipeline (triage → analysis → drafting → senior review) and a versioned knowledge base with automated curation.">Montei um pipeline de validação em camadas (triagem → análise → redação → revisão sênior) e uma base de conhecimento versionada com curadoria automática.</li>
           </ul>
         </article>
         <article class="job">
-          <div class="job-head"><h3>Desenvolvedor Back End Java <span>· SEAP-MA</span></h3><time>jan 2024 – fev 2026</time></div>
-          <div class="meta">Governo do Estado do Maranhão · Remoto · estagiário até out 2024, depois desenvolvedor</div>
+          <div class="job-head"><h3 data-en="Java Back End Developer <span>· SEAP-MA</span>">Desenvolvedor Back End Java <span>· SEAP-MA</span></h3><time data-en="Jan 2024 – Feb 2026">jan 2024 – fev 2026</time></div>
+          <div class="meta" data-en="Maranhão State Government · Remote · intern until Oct 2024, then developer">Governo do Estado do Maranhão · Remoto · estagiário até out 2024, depois desenvolvedor</div>
           <ul>
-            <li>Desenvolvi e mantive 4+ microsserviços com Java 17 e Spring Boot 3 em produção.</li>
-            <li>Migrei 2 módulos legados para microsserviços, com queda de cerca de 40% no tempo de resposta das APIs.</li>
-            <li>Implementei mensageria com RabbitMQ e dead-letter queues, testes com JUnit 5, Mockito, JaCoCo e SonarQube, e um pipeline de CI/CD completo.</li>
+            <li data-en="Built and maintained 4+ microservices with Java 17 and Spring Boot 3 in production.">Desenvolvi e mantive 4+ microsserviços com Java 17 e Spring Boot 3 em produção.</li>
+            <li data-en="Migrated 2 legacy modules to microservices, cutting API response time by about 40%.">Migrei 2 módulos legados para microsserviços, com queda de cerca de 40% no tempo de resposta das APIs.</li>
+            <li data-en="Implemented RabbitMQ messaging with dead-letter queues, tests with JUnit 5, Mockito, JaCoCo and SonarQube, and a full CI/CD pipeline.">Implementei mensageria com RabbitMQ e dead-letter queues, testes com JUnit 5, Mockito, JaCoCo e SonarQube, e um pipeline de CI/CD completo.</li>
           </ul>
         </article>
         <article class="job">
-          <div class="job-head"><h3>Desenvolvedor Back End Java <span>· Connection Express</span></h3><time>jan 2025 – dez 2025</time></div>
-          <div class="meta">Estados Unidos · Remoto · Freelance</div>
+          <div class="job-head"><h3 data-en="Java Back End Developer <span>· Connection Express</span>">Desenvolvedor Back End Java <span>· Connection Express</span></h3><time data-en="Jan 2025 – Dec 2025">jan 2025 – dez 2025</time></div>
+          <div class="meta" data-en="United States · Remote · Freelance">Estados Unidos · Remoto · Freelance</div>
           <ul>
-            <li>Entreguei features de back end para uma plataforma SaaS com usuários nos EUA, em um time distribuído que trabalhava 100% em inglês.</li>
-            <li>Integrei a Google Calendar API para automatizar agendamentos da equipe de operações.</li>
+            <li data-en="Shipped back end features for a SaaS platform with users in the US, on a distributed team working 100% in English.">Entreguei features de back end para uma plataforma SaaS com usuários nos EUA, em um time distribuído que trabalhava 100% em inglês.</li>
+            <li data-en="Integrated the Google Calendar API to automate scheduling for the operations team.">Integrei a Google Calendar API para automatizar agendamentos da equipe de operações.</li>
           </ul>
         </article>
         <article class="job">
-          <div class="job-head"><h3>Desenvolvedor Back End <span>· Amplo Soluções</span></h3><time>jan 2024 – jan 2025</time></div>
-          <div class="meta">São Luís · Remoto · Freelance</div>
+          <div class="job-head"><h3 data-en="Back End Developer <span>· Amplo Soluções</span>">Desenvolvedor Back End <span>· Amplo Soluções</span></h3><time data-en="Jan 2024 – Jan 2025">jan 2024 – jan 2025</time></div>
+          <div class="meta" data-en="São Luís, Brazil · Remote · Freelance">São Luís · Remoto · Freelance</div>
           <ul>
-            <li>Construí endpoints REST com Spring Boot para autenticação, CRUD e relatórios, documentados em OpenAPI.</li>
-            <li>Modelei o banco PostgreSQL até a 3FN e apoiei o front em React.js.</li>
+            <li data-en="Built REST endpoints with Spring Boot for authentication, CRUD and reports, documented with OpenAPI.">Construí endpoints REST com Spring Boot para autenticação, CRUD e relatórios, documentados em OpenAPI.</li>
+            <li data-en="Modeled the PostgreSQL database up to 3NF and supported the React.js front end.">Modelei o banco PostgreSQL até a 3FN e apoiei o front em React.js.</li>
           </ul>
         </article>
       </div>
@@ -329,7 +346,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 
   <section id="projetos">
     <div class="wrap">
-      <div class="sec-head center"><span class="eyebrow">Projetos</span><h2>O que eu construí</h2></div>
+      <div class="sec-head center"><span class="eyebrow" data-en="Projects">Projetos</span><h2 data-en="What I've built">O que eu construí</h2></div>
       <div class="projects">
         <article class="project">
           <div class="preview" aria-hidden="true">
@@ -340,16 +357,16 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
             </div>
           </div>
           <div class="p-body">
-            <span class="p-kind">Microsserviços</span>
-            <h3>Agendador de Tarefas</h3>
-            <p>Sistema distribuído com quatro serviços. O de usuários tem login JWT e consulta de CEP no ViaCEP. As tarefas ficam no MongoDB. Lembretes saem por e-mail com templates Thymeleaf, e um BFF com job agendado orquestra tudo.</p>
+            <span class="p-kind" data-en="Microservices">Microsserviços</span>
+            <h3 data-en="Task Scheduler">Agendador de Tarefas</h3>
+            <p data-en="A distributed system with four services. The user service has JWT login and Brazilian postal code lookup via ViaCEP. Tasks are stored in MongoDB. Reminders go out by email with Thymeleaf templates, and a BFF with a scheduled job orchestrates everything.">Sistema distribuído com quatro serviços. O de usuários tem login JWT e consulta de CEP no ViaCEP. As tarefas ficam no MongoDB. Lembretes saem por e-mail com templates Thymeleaf, e um BFF com job agendado orquestra tudo.</p>
             <div class="tags"><span class="tag">Java 17</span><span class="tag">Spring Boot</span><span class="tag">OpenFeign</span><span class="tag">JWT</span><span class="tag">MongoDB</span><span class="tag">Docker</span></div>
           </div>
           <div class="p-links">
             <a href="https://github.com/GabrielBarrilli/bff-agendador-tarefas" target="_blank" rel="noopener">BFF <svg><use href="#i-gh"/></svg></a>
-            <a href="https://github.com/GabrielBarrilli/usuario" target="_blank" rel="noopener">Usuário <svg><use href="#i-gh"/></svg></a>
-            <a href="https://github.com/GabrielBarrilli/agendador-tarefas" target="_blank" rel="noopener">Tarefas <svg><use href="#i-gh"/></svg></a>
-            <a href="https://github.com/GabrielBarrilli/notificacao" target="_blank" rel="noopener">Notificação <svg><use href="#i-gh"/></svg></a>
+            <a href="https://github.com/GabrielBarrilli/usuario" target="_blank" rel="noopener"><span data-en="Users">Usuário</span> <svg><use href="#i-gh"/></svg></a>
+            <a href="https://github.com/GabrielBarrilli/agendador-tarefas" target="_blank" rel="noopener"><span data-en="Tasks">Tarefas</span> <svg><use href="#i-gh"/></svg></a>
+            <a href="https://github.com/GabrielBarrilli/notificacao" target="_blank" rel="noopener"><span data-en="Notifications">Notificação</span> <svg><use href="#i-gh"/></svg></a>
           </div>
         </article>
         <article class="project">
@@ -363,25 +380,25 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
           </div>
           <div class="p-body">
             <span class="p-kind">Full stack</span>
-            <h3>Livraria Barrilli</h3>
-            <p>Catálogo de livros completo, com API REST em Spring Boot e PostgreSQL, front end em React e ambiente em Docker.</p>
+            <h3 data-en="Barrilli Bookstore">Livraria Barrilli</h3>
+            <p data-en="A complete book catalog with a Spring Boot and PostgreSQL REST API, a React front end and a Docker environment.">Catálogo de livros completo, com API REST em Spring Boot e PostgreSQL, front end em React e ambiente em Docker.</p>
             <div class="tags"><span class="tag">Spring Boot</span><span class="tag">PostgreSQL</span><span class="tag">React</span><span class="tag">Docker</span></div>
           </div>
           <div class="p-links">
-            <a href="https://github.com/GabrielBarrilli/Desafio-Engineer-Fullstack" target="_blank" rel="noopener">Código <svg><use href="#i-gh"/></svg></a>
+            <a href="https://github.com/GabrielBarrilli/Desafio-Engineer-Fullstack" target="_blank" rel="noopener"><span data-en="Code">Código</span> <svg><use href="#i-gh"/></svg></a>
           </div>
         </article>
         <article class="project">
           <div class="preview" aria-hidden="true">
-            <div class="pipe"><span class="node">triagem</span><span class="arrow">→</span><span class="node">análise</span><span class="arrow">→</span><span class="node">redação</span><span class="arrow">→</span><span class="node main">revisão sênior</span></div>
+            <div class="pipe" data-en='<span class="node">triage</span><span class="arrow">→</span><span class="node">analysis</span><span class="arrow">→</span><span class="node">drafting</span><span class="arrow">→</span><span class="node main">senior review</span>'><span class="node">triagem</span><span class="arrow">→</span><span class="node">análise</span><span class="arrow">→</span><span class="node">redação</span><span class="arrow">→</span><span class="node main">revisão sênior</span></div>
           </div>
           <div class="p-body">
-            <span class="p-kind">Caso profissional · IA</span>
-            <h3>Automação jurídica com agentes</h3>
-            <p>Arquitetura de agentes de IA integrada às rotinas de um escritório de advocacia. Cada etapa do fluxo valida a anterior, e uma base de conhecimento versionada é limpa automaticamente. O ciclo de um processo caiu de 1 semana para 2 dias.</p>
-            <div class="tags"><span class="tag">Claude Code</span><span class="tag">Agent Skills</span><span class="tag">RAG</span><span class="tag">Automação</span></div>
+            <span class="p-kind" data-en="Professional case · AI">Caso profissional · IA</span>
+            <h3 data-en="Legal workflow automation with agents">Automação jurídica com agentes</h3>
+            <p data-en="An AI agent architecture built into a law firm's daily routines. Each step of the workflow validates the previous one, and a versioned knowledge base is cleaned up automatically. A process that took 1 week now takes 2 days.">Arquitetura de agentes de IA integrada às rotinas de um escritório de advocacia. Cada etapa do fluxo valida a anterior, e uma base de conhecimento versionada é limpa automaticamente. O ciclo de um processo caiu de 1 semana para 2 dias.</p>
+            <div class="tags"><span class="tag">Claude Code</span><span class="tag">Agent Skills</span><span class="tag">RAG</span><span class="tag" data-en="Automation">Automação</span></div>
           </div>
-          <p class="p-note">Projeto interno, sem código público.</p>
+          <p class="p-note" data-en="Internal project, no public code.">Projeto interno, sem código público.</p>
         </article>
       </div>
     </div>
@@ -390,19 +407,19 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   <section id="formacao">
     <div class="wrap edu">
       <div>
-        <span class="label">Formação</span>
-        <h3>Bacharelado em Engenharia de Software</h3>
-        <p>UNDB, Centro Universitário Dom Bosco · concluído em jun 2026</p>
-        <p>TCC: <em>Migração de sistemas monolíticos para microsserviços: padrões, estratégias e critérios de decisão</em>.</p>
+        <span class="label" data-en="Education">Formação</span>
+        <h3 data-en="B.Sc. in Software Engineering">Bacharelado em Engenharia de Software</h3>
+        <p data-en="UNDB, Centro Universitário Dom Bosco · completed Jun 2026">UNDB, Centro Universitário Dom Bosco · concluído em jun 2026</p>
+        <p data-en="Thesis: <em>Migrating monolithic systems to microservices: patterns, strategies and decision criteria</em>.">TCC: <em>Migração de sistemas monolíticos para microsserviços: padrões, estratégias e critérios de decisão</em>.</p>
       </div>
       <div>
-        <span class="label">Certificação</span>
+        <span class="label" data-en="Certification">Certificação</span>
         <h3>Java and Spring Boot Microservices</h3>
         <p>Udemy</p>
       </div>
       <div>
-        <span class="label">Idiomas</span>
-        <ul><li>Português: nativo</li><li>Inglês: avançado, de uso profissional</li><li>Espanhol: intermediário</li></ul>
+        <span class="label" data-en="Languages">Idiomas</span>
+        <ul data-en="<li>Portuguese: native</li><li>English: advanced, professional use</li><li>Spanish: intermediate</li>"><li>Português: nativo</li><li>Inglês: avançado, de uso profissional</li><li>Espanhol: intermediário</li></ul>
       </div>
     </div>
   </section>
@@ -410,33 +427,59 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   <section id="contato">
     <div class="wrap contact">
       <div class="asks">
-        <span class="eyebrow" style="justify-self:start">Vamos conversar</span>
-        <div class="ask"><h3>Tem uma vaga?</h3><p>Procuro posições de back end Java, remotas ou híbridas. Meu fuso permite trabalhar o dia todo no horário do leste dos EUA. <a href="Gabriel_Barrilli_Backend_Java.pdf" target="_blank" rel="noopener">Veja o currículo</a>.</p></div>
-        <div class="ask"><h3>Quer automatizar um processo com IA?</h3><p>Já reduzi um ciclo de 1 semana para 2 dias usando agentes. Conte qual é o seu gargalo.</p></div>
-        <div class="ask"><h3>Quer ver o código?</h3><p>Os projetos estão no <a href="https://github.com/GabrielBarrilli" target="_blank" rel="noopener">GitHub</a>.</p></div>
+        <span class="eyebrow" style="justify-self:start" data-en="Let's talk">Vamos conversar</span>
+        <div class="ask"><h3 data-en="Have an opening?">Tem uma vaga?</h3><p data-en="I'm looking for Java back end roles, remote or hybrid. My time zone overlaps fully with US Eastern business hours. <a href=&quot;Gabriel_Barrilli_Java_Developer.pdf&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>See my résumé</a>.">Procuro posições de back end Java, remotas ou híbridas. Meu fuso permite trabalhar o dia todo no horário do leste dos EUA. <a href="Gabriel_Barrilli_Backend_Java.pdf" target="_blank" rel="noopener">Veja o currículo</a>.</p></div>
+        <div class="ask"><h3 data-en="Want to automate a process with AI?">Quer automatizar um processo com IA?</h3><p data-en="I've cut a one-week cycle down to two days using agents. Tell me where your bottleneck is.">Já reduzi um ciclo de 1 semana para 2 dias usando agentes. Conte qual é o seu gargalo.</p></div>
+        <div class="ask"><h3 data-en="Want to see the code?">Quer ver o código?</h3><p data-en="My projects are on <a href=&quot;https://github.com/GabrielBarrilli&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>GitHub</a>.">Os projetos estão no <a href="https://github.com/GabrielBarrilli" target="_blank" rel="noopener">GitHub</a>.</p></div>
       </div>
       <div class="card">
-        <span class="label">Contato</span>
-        <div class="mail"><code id="email">gabrielbarrillidacruz@gmail.com</code><button type="button" id="copy">Copiar</button></div>
+        <span class="label" data-en="Contact">Contato</span>
+        <div class="mail"><code id="email">gabrielbarrillidacruz@gmail.com</code><button type="button" id="copy" data-en="Copy">Copiar</button></div>
         <div class="socials">
           <a href="https://www.linkedin.com/in/gabriel-barrilli/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a>
           <a href="https://github.com/GabrielBarrilli" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-gh"/></svg></a>
           <a href="mailto:gabrielbarrillidacruz@gmail.com" aria-label="E-mail"><svg><use href="#i-mail"/></svg></a>
         </div>
-        <p class="where">São Luís, MA, Brasil · UTC−3 · presencial, híbrido ou remoto</p>
+        <p class="where" data-en="São Luís, Brazil · UTC−3 · on-site, hybrid or remote">São Luís, MA, Brasil · UTC−3 · presencial, híbrido ou remoto</p>
       </div>
     </div>
   </section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 Gabriel Barrilli da Cruz</span><span>Java · Spring Boot · IA</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Gabriel Barrilli da Cruz</span><span data-en="Java · Spring Boot · AI">Java · Spring Boot · IA</span></div></footer>
 
 <script>
-document.getElementById('copy').addEventListener('click', e => {
-  const b = e.currentTarget, t = document.getElementById('email');
-  navigator.clipboard.writeText(t.textContent).then(() => { b.textContent = 'Copiado'; setTimeout(() => b.textContent = 'Copiar', 1800); })
-    .catch(() => { const r = document.createRange(); r.selectNodeContents(t); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selecionado'; });
-});
+(() => {
+  const texts = [...document.querySelectorAll('[data-en]')];
+  texts.forEach(el => el.dataset.pt = el.innerHTML);
+  const photo = document.getElementById('photo');
+  photo.dataset.ptAlt = photo.alt;
+  const copyBtn = document.getElementById('copy');
+  let lang = 'pt';
+
+  function setLang(l) {
+    lang = l;
+    texts.forEach(el => el.innerHTML = el.dataset[l]);
+    photo.alt = l === 'en' ? photo.dataset.enAlt : photo.dataset.ptAlt;
+    document.documentElement.lang = l === 'en' ? 'en' : 'pt-BR';
+    document.querySelectorAll('a[href$=".pdf"]').forEach(a => a.setAttribute('href', l === 'en' ? 'Gabriel_Barrilli_Java_Developer.pdf' : 'Gabriel_Barrilli_Backend_Java.pdf'));
+    document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
+    try { localStorage.setItem('lang', l); } catch {}
+  }
+
+  document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+
+  let saved = null;
+  try { saved = localStorage.getItem('lang'); } catch {}
+  setLang(saved || (/^pt/i.test(navigator.language || 'pt') ? 'pt' : 'en'));
+
+  copyBtn.addEventListener('click', () => {
+    const t = document.getElementById('email');
+    const done = lang === 'en' ? ['Copied', 'Copy', 'Selected'] : ['Copiado', 'Copiar', 'Selecionado'];
+    navigator.clipboard.writeText(t.textContent).then(() => { copyBtn.textContent = done[0]; setTimeout(() => copyBtn.textContent = done[1], 1800); })
+      .catch(() => { const r = document.createRange(); r.selectNodeContents(t); const s = getSelection(); s.removeAllRanges(); s.addRange(r); copyBtn.textContent = done[2]; });
+  });
+})();
 </script>
 
 </body>
